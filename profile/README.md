@@ -1,38 +1,38 @@
-![The Span · Independent Software Studio. Thoughtfully crafted digital tools for a quieter, more meaningful life. Human and Artificial Intelligence in Partnership.](https://raw.githubusercontent.com/the-span/.github/main/profile/assets/the-span.png)
+[![The Span · Independent Software Studio. Thoughtfully crafted digital tools for a quieter, more meaningful life. Human and Artificial Intelligence in Partnership.](https://raw.githubusercontent.com/the-span/.github/main/profile/assets/the-span.png)](https://thespan.studio/)
+
+<p align="center"><a href="https://thespan.studio/"><strong>thespan.studio</strong></a>　·　<a href="https://thespan.studio/#soundscapes">Listen in your browser</a>　·　<a href="https://github.com/ShestakovEA89">Meet the founder</a></p>
+
+## A library by the river
+
+Open [**Soundscapes**](https://thespan.studio/#soundscapes) and choose *The River*. Turn down the wind. Leave a bell on the far bank. Bring up the rustle of pages until you can just hear someone turning one.
+
+There’s no library in the painting. Now you can hear one.
+
+[![One boat, four seasons. Spring dawn, summer afternoon, autumn dusk and a winter night. Open Soundscapes.](https://raw.githubusercontent.com/the-span/.github/main/profile/assets/river.jpg)](https://thespan.studio/#soundscapes)
 
 <p align="center"><sub>THE SPAN　 /　 COMMONS　 ·　 01</sub></p>
-
 <h2 align="center"><a href="https://github.com/the-span/Soundscapes">Soundscapes</a></h2>
-
 <p align="center"><em>The quiet places we carry within.</em></p>
 
-<p align="center"><a href="https://the-span.minigrebe2.chatgpt.site/#soundscapes"><strong>Listen in your browser</strong></a>　·　<a href="https://the-span.minigrebe2.chatgpt.site/">Visit The Span</a></p>
+**Commons** is where we share our free, open-source tools. Our first is a little record player for places. Eight landscapes, twelve layers of sound and a choice of season and light. Save a record to come back to the same painting and mix.
 
-Turn down the wind. Leave the river and a single bell on the far bank. Add the rustle of turning pages. Now you have a library by the water.
-
-![The same boat on the river at spring dawn, summer noon, autumn dusk and on a winter night.](https://raw.githubusercontent.com/the-span/.github/main/profile/assets/river.jpg)
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/the-span/.github/main/profile/assets/eight-places.m4a"><strong>Download the sound walk</strong></a>　·　8 places　·　1 min 20 s　·　M4A
-</p>
-
-**Commons** is our collection of free, open-source tools. Our first release is **Soundscapes for Mac**. Mix twelve sounds, choose the season and the light, then save the scene like a record you can play again. The Mac app works offline. You can also listen in your browser. Neither version needs an account or a microphone.
-
-[Explore the code](https://github.com/the-span/Soundscapes)　·　[Source release 1.1.0](https://github.com/the-span/Soundscapes/releases/tag/v1.1.0)　·　[Build on Mac](https://github.com/the-span/Soundscapes#build-on-macos)
+- **[Listen on the web](https://thespan.studio/#soundscapes)** · No account or microphone. Your records stay in this browser on this device.
+- **[Build the Mac app](https://github.com/the-span/Soundscapes#build-on-macos)** · An offline player in English and Russian. [Source release · MIT](https://github.com/the-span/Soundscapes/releases/tag/v1.1.0).
+- **[Download the sound walk](https://raw.githubusercontent.com/the-span/.github/main/profile/assets/eight-places.m4a)** · All eight places in 80 seconds, M4A.
 
 <details>
-<summary>По-русски</summary>
+<summary><strong>По-русски · Библиотека у воды</strong></summary>
 
 ### The Span · Независимая студия
 
 Цифровые инструменты, созданные с вниманием к более спокойной и осмысленной жизни.
 
-[**Слушать в браузере**](https://the-span.minigrebe2.chatgpt.site/#soundscapes)　·　[Сайт студии](https://the-span.minigrebe2.chatgpt.site/)
+Открой [**Фонотеку**](https://thespan.studio/#soundscapes) и выбери «У реки». Убавь ветер. Оставь колокол с другого берега. Теперь понемногу прибавляй «Страницы», пока не услышишь, как кто-то рядом перевернул лист.
 
-**Фонотека** — первое приложение нашей открытой коллекции Commons. Убавь ветер. Оставь реку и колокол с другого берега. Добавь чуть-чуть шелеста страниц. Вот и библиотека у воды.
+На акварели нет библиотеки. А с закрытыми глазами она там есть.
 
-Выбери одно из восьми мест, время суток и сезон. Собери из двенадцати звуков свою пластинку и сохрани её вместе с акварелью. На Маке приложение работает и без интернета. В браузере пластинки сохраняются на этом устройстве. Обе версии работают без регистрации и микрофона.
+**Commons** — наша коллекция бесплатных программ с открытым кодом. В первой из них можно выбрать одно из восьми мест, время суток и сезон. Собери из двенадцати звуков свою пластинку и сохрани её вместе с акварелью. В браузере пластинки остаются на этом устройстве. Приложение для Мака работает без интернета. Обе версии обходятся без регистрации и микрофона.
 
-[Звуковая прогулка · 80 секунд, M4A](https://raw.githubusercontent.com/the-span/.github/main/profile/assets/eight-places.m4a)　·　[Исходники 1.1.0](https://github.com/the-span/Soundscapes/releases/tag/v1.1.0)　·　[Сборка на Маке](https://github.com/the-span/Soundscapes/blob/main/README.ru.md#как-собрать-на-маке)
+[Слушать](https://thespan.studio/#soundscapes)　·　[Звуковая прогулка · 80 секунд, M4A](https://raw.githubusercontent.com/the-span/.github/main/profile/assets/eight-places.m4a)　·　[Собрать на Маке](https://github.com/the-span/Soundscapes/blob/main/README.ru.md#как-собрать-на-маке)　·　[О Жене](https://github.com/ShestakovEA89)
 
 </details>
